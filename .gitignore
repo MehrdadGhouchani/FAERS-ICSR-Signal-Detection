@@ -1,0 +1,9 @@
+data/
+*.txt
+!requirements.txt
+*.csv
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+.env
